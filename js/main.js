@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('[data-language-select]').forEach(select=>{select.addEventListener('change',()=>{const lang=select.value;const page=select.dataset.page||'index';window.location.href=lang==='en'?`/A-Live_Word/${page==='index'?'':page+'.html'}`:`/A-Live_Word/${lang}/${page==='index'?'':page+'.html'}`})})});
